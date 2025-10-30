@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Shop — Produk</title>
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#home" class="logo">CREASE</a>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburgerBtn" aria-label="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <h1>Produk Pilihan</h1>
+      <p class="lead">Hover ke produk untuk melihat warna & efek. Klik <strong>View More</strong> untuk detail.</p>
+    </section>
+
+   <div class="products-grid" id="productsGrid">
+      
+        <article class="product-card" data-color="--brown" data-name="Coffee Milk" data-price="Rp25.000" data-desc="Kopi susu lembut dengan aroma karamel." data-image="download.webp">
+          <div class="card-content">
+            <div class="meta">
+              <span class="sku">#01</span>
+              <h3 class="product-title">Coffee Milk</h3>
+            </div>
+            <p class="short">Kopi susu hangat — lembut & creamy.</p>
+            <div class="card-actions">
+              <button class="btn view-more">View More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-color="--ivory" data-name="Classic S'mores" data-price="Rp22.000" data-desc="Marshmallow panggang lumer dengan lelehan coklat dan biskuit graham cracker renyah." data-image="OIP.webp">
+          <div class="card-content">
+            <div class="meta">
+              <span class="sku">#02</span>
+              <h3 class="product-title">Classic S'mores</h3>
+            </div>
+            <p class="short">Lumer, manis, dan klasik.</p>
+            <div class="card-actions">
+              <button class="btn view-more">View More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-color="--hotdog" data-name="Beef Hot Dog" data-price="Rp28.000" data-desc="Sosis sapi premium dengan roti bun lembut, lengkap dengan saus, dan mustard pilihan." data-image="OIP (1).webp">
+          <div class="card-content">
+            <div class="meta">
+              <span class="sku">#03</span>
+              <h3 class="product-title">Beef Hot Dog</h3>
+            </div>
+            <p class="short">Klasik, ngenyangin, dan mantap.</p>
+            <div class="card-actions">
+              <button class="btn view-more">View More</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-color="--maroon" data-name="Strawberry Shake" data-price="Rp27.000" data-desc="Strawberry manis dengan tekstur lembut, es krim vanilla, dan fresh milk." data-image="strawberry-milkshake-3.webp">
+          <div class="card-content">
+            <div class="meta">
+              <span class="sku">#04</span>
+              <h3 class="product-title">Strawberry Shake</h3>
+            </div>
+            <p class="short">Manis, lembut, favorit semua orang.</p>
+            <div class="card-actions">
+              <button class="btn view-more">View More</button>
+            </div>
+          </div>
+        </article>
+        
+      </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about-section">
+      <h2>Tentang Kami</h2>
+      <p>Selamat datang di MiniShop! Kami adalah tempat santaimu buat dapetin <i>comfort food</i> terbaik. Kami percaya sama enaknya <strong>S'mores</strong> yang lumer, <strong>Kopi Susu</strong> yang pas <i>creamy</i>-nya, <strong>Hot Dog</strong> klasik yang bikin nagih, dan <strong>Strawberry Shake</strong> yang seger banget. Semua kami buat <i>fresh</i> buat nemenin harimu.</p>
+    </section>
+
+    <section id="contact" class="container contact-section">
+      <h2>Contact</h2>
+      <p>Hubungi kami: <a href="mailto:hello@minishop.local">hello@minishop.local</a></p>
+    </section>
+  </main>
+
+  <div id="productDetail" class="product-detail" aria-hidden="true">
+    <div class="detail-inner">
+      <button id="backBtn" class="btn-back" aria-label="back">← Back</button>
+      <div class="detail-content">
+        <div class="detail-media">
+          <div class="img-placeholder">Image</div>
+        </div>
+        <div class="detail-info">
+          <h3 id="detailTitle">Product Title</h3>
+          <p id="detailPrice" class="price">Rp0</p>
+          <p id="detailDesc" class="desc">Deskripsi produk...</p>
+          <div class="detail-actions">
+            <button class="btn" id="addCartBtn">Add to Cart</button>
+            <button class="btn outline" id="shareBtn">Share</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> MiniShop — All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
